@@ -43,7 +43,7 @@ class Rungler(Patch):
         sh8 = SampleAndHold(input=sh7, clock=clock)
         graph.add_node(FeedbackBufferWriter(buf, sh8, 0.05))
         RUNGLER = (sh6/8) + (sh7/4) + (sh8/2)
-        self.output = XOR
+        self.output = RUNGLER
         self.set_auto_free(False)
 
 class Benjolin(Patch):
